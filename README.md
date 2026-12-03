@@ -11,7 +11,8 @@
  
   **🛠️ Tech Stack**
    <br/><br/>
-  
+  <!-- LANG_DIST_START -->
+<!-- LANG_DIST_END -->
  ### 🎮 Contribution Canvas
 
 <div align="center">
